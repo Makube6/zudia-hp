@@ -23,8 +23,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Nunito+Sans:wght@600;700&display=swap">
-<link rel="stylesheet" href="css/style.css?v=20261107">
-<script src="js/main.js?v=20261107" defer></script>
+<link rel="stylesheet" href="css/style.css?v=20261109b">
+<script src="js/main.js?v=20261109b" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -57,7 +57,7 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 
 <header class="site-header">
   <div class="wrap">
@@ -96,9 +96,13 @@
 <main id="top">
 
   <!-- ヒーロー：何の会社かを一文で言い切る（Navy 地） -->
-  <section class="corp-hero on-navy">
-    <div class="wrap">
-      <div>
+  <section class="hero-frame">
+    <div class="hero-media on-navy">
+      <!-- 場面の切り替え：img（または video）を足すと順に切り替わる。1枚ならゆっくり引くだけ -->
+      <div class="hero-slides" data-hero-slides>
+        <img class="hero-slide is-active" src="assets/hero.jpg" srcset="assets/hero-sm.jpg 900w, assets/hero.jpg 1672w" sizes="100vw" alt="" width="1672" height="941" fetchpriority="high">
+      </div>
+      <div class="hero-copy">
         <p class="eyebrow">Forward Deployed Engineering <span class="label-ja">もっと、あなたへ。</span></p>
         <h1>あなたの現場に入り込み、<br>事業を前へ進める。</h1>
         <p class="lead">株式会社ZUDIAは、FDE（Forward Deployed Engineer）型の事業推進パートナーです。外から提案するのではなく、エンジニアがお客様のチームの一員として現場に入り、AI導入、AI検索対策、Web・システム開発、新規事業の立ち上げを、実装と定着まで担います。</p>
@@ -107,16 +111,13 @@
           <a class="btn btn-ghost" href="#model">支援のかたちを見る</a>
         </div>
       </div>
-      <div class="hero-mark">
-        <img src="assets/zudia-symbol.png" alt="ZUDIAのシンボル。前へ伸びる一本の道を表したZ" width="412" height="319">
-      </div>
     </div>
   </section>
 
   <!-- お知らせ。新しいものを上に足す -->
   <section class="section news-sec" id="news" aria-labelledby="news-title">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head no-big">
         <p class="eyebrow">News</p>
         <h2 class="h3" id="news-title">お知らせ</h2>
       </div>
@@ -168,7 +169,7 @@
   <section class="section tint" id="model">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="eyebrow">Forward Deployed Engineering</p>
+        <p class="eyebrow">FDE</p>
         <h2 class="h2">エンジニアが、<br>お客様のチームに入る。</h2>
         <p>米国のテクノロジー企業で広がる FDE（Forward Deployed Engineer）は、エンジニアが顧客の現場に入り込み、社員と同じチームで課題の解決と実装を進める働き方です。ZUDIAはこの考え方で、中小企業やスタートアップの事業を支援します。</p>
       </div>
@@ -504,9 +505,7 @@
           <dd>2026年9月</dd>
           <dt>資本金</dt>
           <dd>300万円</dd>
-          <dt>法人番号</dt>
-          <dd>8011001181275</dd>
-          <dt>適格請求書発行事業者登録番号</dt>
+          <dt>インボイス登録番号</dt>
           <dd>T8011001181275</dd>
           <dt>事業内容</dt>
           <dd>AI導入支援（業務効率化・生成AI導入・自動化）／AI検索対策（AIO・LLMO診断と実装）／サイト改善・Web制作／Web・アプリ開発（Webサービス・LINE・システム・プロダクト）／新規事業伴走（企画・営業・PoC・マーケティング・立ち上げ）／自社プロダクトの開発・運営（PostonAI ほか）</dd>
@@ -522,7 +521,7 @@
     <div class="wrap">
       <div class="reveal">
         <p class="eyebrow">Contact</p>
-        <div class="section-head">
+        <div class="section-head no-big">
           <h2 class="h2">お問い合わせ</h2>
           <p>業務の困りごと、AIに自社が出てこない理由、新しい事業のアイデア。まだ形になっていないご相談でも構いません。内容を確認のうえ、担当者よりご連絡します。</p>
         </div>

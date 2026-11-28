@@ -100,6 +100,22 @@
     }
   }
 
+  // ヒーローの場面切り替え：.hero-slides の中の img / video を順に表示する（1枚なら何もしない）
+  var slideBox = document.querySelector('[data-hero-slides]');
+  if (slideBox) {
+    var slides = slideBox.querySelectorAll('.hero-slide');
+    if (slides.length > 1 && !reduce) {
+      var cur = 0;
+      setInterval(function () {
+        slides[cur].classList.remove('is-active');
+        cur = (cur + 1) % slides.length;
+        var next = slides[cur];
+        if (next.tagName === 'VIDEO') { try { next.currentTime = 0; next.play(); } catch (err) {} }
+        next.classList.add('is-active');
+      }, 6000);
+    }
+  }
+
   // 年号
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();
