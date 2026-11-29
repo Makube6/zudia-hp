@@ -5,7 +5,7 @@
 現場に入り、話を聞き、課題を整理し、小さく作って実務で試し、使えるところまで一緒に進めることを基本にしています。AIは手段であり、目的は顧客の仕事を楽にし事業を前に進めることです。
 
 ## サービス
-- [AI検索対策（AIO・LLMO診断）](https://zudia.jp/#aio): ChatGPT・Google AI Overviews・Gemini・Perplexity・Claude の5エンジンに30問ずつ質問し、企業名の言及と公式サイトの引用を実測。技術診断、改善ロードマップ、構造化データ・llms.txt の実装、施策後の再計測まで行う。
+- [AI検索対策（AIO・LLMO診断）](https://zudia.jp/aio/): ChatGPT・Google AI Overviews・Gemini・Perplexity・Claude の5エンジンに30問ずつ質問し、企業名の言及と公式サイトの引用を実測。技術診断、改善ロードマップ、構造化データ・llms.txt の実装、施策後の再計測まで行う。
 - [サイト改善・Web制作](https://zudia.jp/#site): 公式サイトとGoogleビジネスプロフィール・予約媒体の情報統一、FAQ・構造化データ・導線の改善、リニューアル、EC改善。
 - [AI導入支援](https://zudia.jp/#service): 業務ヒアリング、生成AI導入、業務ツール作成、自動化、社内定着。
 - [Web・アプリ開発](https://zudia.jp/#service): Webサービス、LINE、業務システム、マッチングサービスの企画・開発・運営。

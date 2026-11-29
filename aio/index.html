@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI検索対策（AIO・LLMO診断）｜生成AIに選ばれる会社へ｜株式会社ZUDIA</title>
+<meta name="description" content="ChatGPT・Google AI Overviews・Gemini・Perplexity・Claude の5つの生成AIに30問ずつ質問し、御社の名前が出るか・公式サイトが引用されるかを実測。技術診断、改善の実装、施策後の再計測まで株式会社ZUDIAが行うAI検索対策（AIO・LLMO）サービスです。">
+<!--
+  AI検索対策（AIO・LLMO診断）の商品ページ（2026-11-29 初稿）。公開URL: https://zudia.jp/aio/
+  - 読み手: 自社がAIの回答に出てこないと感じている経営者・Web担当者
+  - 料金は未確定のため「個別にお見積り」。決まったら #price を差し替える
+  - 事例の数字はトップ・実績ページと同じもの（FP相談Q&Aサイト: Search Console 2026年9月→10月）
+  - 色・書体は ../css/style.css のトークンのみ。下の <style> も var() だけで書く
+-->
+<meta property="og:title" content="AI検索対策（AIO・LLMO診断）｜株式会社ZUDIA">
+<meta property="og:description" content="5つの生成AIに30問ずつ質問して、御社の名前が出るか・公式サイトが引用されるかを実測。診断から実装、再計測まで。">
+<meta property="og:url" content="https://zudia.jp/aio/">
+<meta property="og:image" content="https://zudia.jp/assets/zudia-primary.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://zudia.jp/aio/">
+<link rel="icon" type="image/png" href="../assets/zudia-symbol.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Nunito+Sans:wght@600;700&display=swap">
+<link rel="stylesheet" href="../css/style.css?v=20261109b">
+<script src="../js/main.js?v=20261109b" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://zudia.jp/aio/#service",
+      "name": "AI検索対策（AIO・LLMO診断）",
+      "alternateName": ["AIO対策", "LLMO対策", "GEO対策", "AI検索診断"],
+      "serviceType": "AI検索対策（AIO・LLMO・GEO）",
+      "description": "ChatGPT・Google AI Overviews・Gemini・Perplexity・Claude の5つの生成AIに30問ずつ質問し、企業名の言及と公式サイトの引用を実測する。技術診断と改善ロードマップを作り、構造化データ・llms.txt・FAQ などを実装し、施策後に同じ条件で再計測する。",
+      "provider": { "@type": "Organization", "@id": "https://zudia.jp/#org", "name": "株式会社ZUDIA", "url": "https://zudia.jp/" },
+      "areaServed": "JP",
+      "audience": { "@type": "BusinessAudience", "audienceType": "生成AIの回答に自社を正しく載せたい企業" },
+      "url": "https://zudia.jp/aio/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "AIO・LLMO とは何ですか？", "acceptedAnswer": { "@type": "Answer", "text": "ChatGPT や Google の AI による概要（AI Overviews）など、生成AIの回答の中で、自社が正しく紹介され、公式サイトが根拠として引用されるようにする取り組みです。AIO は AI Optimization、LLMO は Large Language Model Optimization の略で、GEO（Generative Engine Optimization）とも呼ばれます。" } },
+        { "@type": "Question", "name": "SEO とは何が違いますか？", "acceptedAnswer": { "@type": "Answer", "text": "SEO は検索結果の順位を上げる取り組み、AIO は AI の回答に名前と公式情報が載るようにする取り組みです。土台（読みやすいページ、正しい構造化データ、重複の整理）は共通で、SEO の土台がそのまま AIO にも効きます。違うのは、AI が回答の根拠に使いやすい形で、事実をはっきり書くことに重みがある点です。" } },
+        { "@type": "Question", "name": "どの生成AIを調べますか？", "acceptedAnswer": { "@type": "Answer", "text": "ChatGPT、Google（AI による概要）、Gemini、Perplexity、Claude の5つです。履歴や個人設定が回答に混ざらないよう、一時チャットや未ログインなど条件を揃えて計測し、条件は報告書に記録します。" } },
+        { "@type": "Question", "name": "診断だけ頼むこともできますか？", "acceptedAnswer": { "@type": "Answer", "text": "できます。診断と改善のロードマップまでをお渡しし、実装は御社や制作会社で進めていただく形にも対応します。実装まで ZUDIA にお任せいただくこともできます。" } },
+        { "@type": "Question", "name": "効果はどのくらいで出ますか？", "acceptedAnswer": { "@type": "Answer", "text": "サイトの状態によって変わります。FP相談Q&Aサイトの事例では、施策から1か月で Google の AI による概要が公式ページを引用するようになり、Google に登録されたページが9%増えました。生成AIの回答は日によって変わるため、同じ質問・同じ条件で再計測して比べます。" } },
+        { "@type": "Question", "name": "WordPress や Shopify のサイトでも対応できますか？", "acceptedAnswer": { "@type": "Answer", "text": "対応できます。これまで Shopify、独自に作られたCMS、静的サイトで実装してきました。サイトを触れない場合は、そのまま反映できる原稿と設定の仕様をお渡しします。" } },
+        { "@type": "Question", "name": "AI に必ず推薦されるようになりますか？", "acceptedAnswer": { "@type": "Answer", "text": "お約束はできません。生成AIの回答は各社のAIが決めるもので、外から操作することはできないからです。ZUDIA が行うのは、AI が御社を正しく理解し、公式サイトを根拠に選びやすくする土台づくりと、その結果を実測で確かめることです。" } }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://zudia.jp/" },
+        { "@type": "ListItem", "position": 2, "name": "AI検索対策（AIO・LLMO診断）", "item": "https://zudia.jp/aio/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+/* AIO 商品ページ専用。色は style.css のトークンだけを使う */
+.lp-hero .wrap { align-items: center; }
+.lp-hero h1 { font-size: clamp(32px, 5.2vw, 60px); line-height: 1.28; }
+.mock { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; box-shadow: 0 30px 60px -36px var(--brand-navy); display: grid; gap: 12px; min-width: 0; }
+.mock-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 13px; color: var(--ink-faint); }
+.mock-title { font-family: var(--font-heading); font-weight: 700; font-size: 16px; color: var(--ink); }
+.mock table { width: 100%; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+.mock th, .mock td { padding: 9px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+.mock th { font-size: 12px; color: var(--ink-faint); font-weight: 700; }
+.mock td:not(:first-child), .mock th:not(:first-child) { text-align: right; }
+.mock tr:last-child td { border-bottom: 0; }
+.tag { font-size: 12px; font-weight: 500; padding: 2px 10px; border-radius: 999px; white-space: nowrap; }
+.tag-ok { background: var(--ok-bg); color: var(--ok); }
+.tag-run { background: var(--accent-soft); color: var(--accent); }
+.mock-note { font-size: 12px; color: var(--ink-faint); margin: 0; }
+
+.pains { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; list-style: none; padding: 0; margin: 0; }
+.pains li { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; background: var(--surface); font-weight: 500; }
+.pains-answer { margin-top: 28px; font-family: var(--font-heading); font-weight: 700; font-size: clamp(18px, 2vw, 22px); }
+
+.define { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.define p { max-width: 44em; }
+.terms { margin: 0; display: grid; gap: 10px; }
+.terms div { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: var(--surface); display: grid; gap: 4px; }
+.terms dt { font-family: var(--font-display); font-weight: 700; letter-spacing: .06em; color: var(--hot); }
+.terms dd { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+@media (max-width: 760px) { .define { grid-template-columns: 1fr; } }
+
+.engines { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.engines table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.engines th, .engines td { padding: 14px 18px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.engines tr:last-child th, .engines tr:last-child td { border-bottom: 0; }
+.engines thead th { font-size: 13px; color: var(--ink-faint); background: var(--surface-tint); }
+.engines tbody th { font-family: var(--font-heading); font-weight: 700; width: 26%; background: var(--surface); }
+.engines td { background: var(--surface); }
+.engines td small { display: block; margin-top: 4px; font-size: 12.5px; color: var(--ink-faint); }
+.engines td strong { font-variant-numeric: tabular-nums; }
+.measure-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 20px; }
+.measure-points div { border-left: 3px solid var(--hot-2); padding: 4px 0 4px 16px; display: grid; gap: 4px; }
+.measure-points b { font-family: var(--font-heading); }
+.measure-points span { font-size: 14px; color: var(--ink-soft); }
+
+.promises { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.promise { border: 1px solid var(--line); border-radius: 14px; padding: 24px; background: var(--surface); display: grid; gap: 12px; align-content: start; min-width: 0; }
+.promise .num { font-family: var(--font-display); font-weight: 700; font-size: 13px; letter-spacing: .14em; color: var(--hot); }
+.promise h3 { margin: 0; font-size: clamp(19px, 2vw, 22px); }
+.promise dl { margin: 0; display: grid; gap: 10px; }
+.promise dt { font-weight: 700; font-size: 13px; color: var(--ink-faint); }
+.promise dd { margin: 0; font-size: 15px; }
+
+.cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; list-style: none; padding: 0; margin: 20px 0 0; }
+.cases li { padding: 16px 18px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); display: grid; gap: 4px; }
+.cases b { font-family: var(--font-heading); }
+.cases span { font-size: 14px; color: var(--ink-soft); }
+
+.flow { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; counter-reset: f; }
+.flow li { counter-increment: f; border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: grid; gap: 6px; align-content: start; }
+.flow li::before { content: counter(f); font-family: var(--font-display); font-weight: 700; font-size: 22px; background: var(--brand-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.flow b { font-family: var(--font-heading); }
+.flow span { font-size: 14px; color: var(--ink-soft); }
+
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.plan { border: 1px solid var(--line); border-radius: 14px; padding: 24px; background: var(--surface); display: grid; gap: 12px; align-content: start; min-width: 0; }
+.plan .en { font-family: var(--font-display); font-weight: 700; font-size: 12px; letter-spacing: .16em; color: var(--hot); text-transform: uppercase; margin: 0; }
+.plan h3 { margin: 0; font-size: 20px; }
+.plan ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; font-size: 15px; }
+.plan .for { margin: 0; font-size: 13.5px; color: var(--ink-faint); }
+
+.faq { display: grid; gap: 10px; }
+.faq details { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.faq summary { cursor: pointer; padding: 16px 20px; font-weight: 700; font-family: var(--font-heading); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--font-display); color: var(--hot); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 0; padding: 0 20px 18px; color: var(--ink-soft); }
+.faq summary:focus-visible { outline: 2px solid var(--hot-2); outline-offset: 2px; border-radius: 10px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="ZUDIA トップへ">
+      <img src="../assets/zudia-symbol.png" alt="" width="38" height="29">
+      <span>
+        <span class="brand-name">ZUDIA</span><br>
+        <span class="brand-tag">TOWARD YOU</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="ページ内">
+      <a href="#what">AIOとは</a>
+      <a href="#measure">実測の方法</a>
+      <a href="#cases">事例</a>
+      <a href="#plans">プラン</a>
+      <a href="#faq">よくある質問</a>
+      <a class="btn btn-primary" href="#contact">無料で相談する</a>
+    </nav>
+    <details class="menu">
+      <summary>MENU</summary>
+      <div class="menu-list">
+        <a href="#what">AIOとは</a>
+        <a href="#measure">実測の方法</a>
+        <a href="#cases">事例</a>
+        <a href="#plans">プラン</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#contact">無料で相談する</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero lp-hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">AI Search Optimization <span class="label-ja">AIO・LLMO診断</span></p>
+        <h1><span class="line" style="--d:.05s">AIに聞かれたとき、</span><span class="line" style="--d:.2s">御社の名前は</span><span class="line" style="--d:.35s"><span class="grad-text">出ていますか。</span></span></h1>
+        <p class="hero-sub lead reveal" style="--d:.45s">ChatGPT・Google の AI による概要・Gemini・Perplexity・Claude。5つの生成AIに、お客様がしそうな質問を30問ずつ投げ、御社の名前が出るか、公式サイトが引用されるかを実測します。原因を突き止め、直して、同じ条件で測り直すまで、ZUDIA が一緒に進めます。</p>
+        <div class="hero-actions reveal" style="--d:.55s">
+          <a class="btn btn-primary" href="#contact">無料で相談する <span class="arrow">→</span></a>
+          <a class="btn btn-ghost" href="#measure">実測の方法を見る</a>
+        </div>
+      </div>
+      <div class="mock reveal" style="--d:.3s" aria-label="計測結果の画面のイメージ">
+        <div class="mock-head"><span>ベースライン計測</span><span>結果のイメージ</span></div>
+        <div class="mock-title">5エンジン × 30問 = 150件</div>
+        <table>
+          <thead><tr><th>質問の種類</th><th>名前が出た</th><th>公式を引用</th></tr></thead>
+          <tbody>
+            <tr><td>社名で聞く</td><td>92%</td><td>48%</td></tr>
+            <tr><td>サービスで聞く</td><td>60%</td><td>15%</td></tr>
+            <tr><td>社名なしで比較</td><td>3%</td><td>0%</td></tr>
+          </tbody>
+        </table>
+        <p class="mock-note">説明のための例です。実際の数字は御社のサイトで測ります。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" id="pain">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Your Problem</p>
+        <h2 class="h2">こんなこと、ありませんか。</h2>
+      </div>
+      <ul class="pains reveal">
+        <li>ChatGPT に業界のおすすめを聞いたら、競合だけが出てきた</li>
+        <li>AI が、古い情報や間違った料金で自社を紹介している</li>
+        <li>検索からのアクセスが、理由が分からないまま減っている</li>
+        <li>AIO や LLMO が大事と聞くが、何から手をつければいいか分からない</li>
+        <li>対策を頼んだが、効いたのかどうかが分からない</li>
+      </ul>
+      <p class="pains-answer reveal">まず必要なのは、推測ではなく、<span class="grad-text">今どう見えているかの実測</span>です。</p>
+    </div>
+  </section>
+
+  <section class="section" id="what">
+    <div class="wrap define">
+      <div class="section-head reveal">
+        <p class="eyebrow">What is AIO</p>
+        <h2 class="h2">AIO（AI検索対策）とは</h2>
+        <p>AIO は、ChatGPT や Google の AI による概要（AI Overviews）など、生成AIの回答の中で、自社が正しく紹介され、公式サイトが根拠として引用されるようにする取り組みです。調べものの入口が、検索結果の一覧から AI の回答に移りつつあります。AI の回答に名前が出なければ、比較の候補にすら入れません。</p>
+        <p>ZUDIA が重視するのは「名前が出たか」より「<strong>公式サイトが引用されたか</strong>」です。引用されていないとき、AI は他社の記事を根拠に御社を語っています。内容を御社が整えられない状態です。</p>
+      </div>
+      <dl class="terms reveal" style="--d:.15s">
+        <div><dt>AIO</dt><dd>AI Optimization。生成AIの回答に、自社の正しい情報が載るようにする取り組みの総称。</dd></div>
+        <div><dt>LLMO</dt><dd>Large Language Model Optimization。ChatGPT などの大規模言語モデルに向けた最適化。AIO とほぼ同じ意味で使われます。</dd></div>
+        <div><dt>GEO</dt><dd>Generative Engine Optimization。生成AIを使った検索エンジン向けの最適化。これも同じ領域を指す呼び方です。</dd></div>
+        <div><dt>SEO との関係</dt><dd>読みやすいページ、正しい構造化データ、重複の整理など、土台は共通です。SEO の土台がそのまま AIO にも効きます。</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section tint" id="measure">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">How We Measure</p>
+        <h2 class="h2">5つの生成AIで、150件を実測します。</h2>
+        <p>生成AIの回答は、履歴や個人設定で変わります。条件を揃えて測り、その条件を報告書に残します。施策の後に、同じ質問・同じ条件で測り直して比べるためです。</p>
+      </div>
+      <div class="engines reveal">
+        <table>
+          <thead><tr><th>生成AI</th><th>計測の条件</th></tr></thead>
+          <tbody>
+            <tr><th>Google（AI による概要）</th><td>未ログイン・個人に合わせた表示を切った状態</td></tr>
+            <tr><th>ChatGPT</th><td>一時チャット（履歴とメモリを使わない）</td></tr>
+            <tr><th>Gemini</th><td>一時チャット</td></tr>
+            <tr><th>Perplexity</th><td>未ログイン</td></tr>
+            <tr><th>Claude</th><td>新規チャット・メモリと個人設定なし</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="measure-points reveal">
+        <div><b>30問・6つの種類</b><span>社名で聞く、不安で聞く（「評判」「やばい」など）、サービスで聞く、比較で聞く、社名なしで候補を聞く、業界の知識を聞く。</span></div>
+        <div><b>名前と引用を分けて記録</b><span>回答に名前が出たか、何位か、公式サイトが引用元に入ったか、代わりにどのサイトが引用されたか。</span></div>
+        <div><b>技術診断もあわせて</b><span>robots.txt、サイトマップ、構造化データ、canonical、llms.txt、計測タグ、検証環境の露出まで、実際に確かめます。</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="promise">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Our Approach</p>
+        <h2 class="h2">ZUDIA の AI検索対策が、<br>大事にしていること。</h2>
+      </div>
+      <div class="promises">
+        <div class="promise reveal">
+          <span class="num">01</span>
+          <h3>推測で書かない</h3>
+          <dl>
+            <dt>何をするか</dt><dd>診断の項目は、すべて実際にサイトを確かめて書きます。「たぶん弱い」ではなく「この質問では1位、この質問では0件」まで示します。</dd>
+            <dt>なぜ</dt><dd>原因が分からないまま施策を足しても、効いたかどうかが判断できないからです。</dd>
+          </dl>
+        </div>
+        <div class="promise reveal" style="--d:.1s">
+          <span class="num">02</span>
+          <h3>直すところまでやる</h3>
+          <dl>
+            <dt>何をするか</dt><dd>構造化データ、FAQ、llms.txt、重複ページの整理、サイトマップ、各媒体の情報の統一まで、ZUDIA が実装します。触れないサイトには、そのまま反映できる原稿と仕様をお渡しします。</dd>
+            <dt>なぜ</dt><dd>報告書だけでは、AI の回答は変わらないからです。</dd>
+          </dl>
+        </div>
+        <div class="promise reveal" style="--d:.2s">
+          <span class="num">03</span>
+          <h3>測り直して確かめる</h3>
+          <dl>
+            <dt>何をするか</dt><dd>施策の後、最初と同じ30問・同じ条件で測り直し、前後を一つの表で比べます。Search Console の数字もあわせて見ます。</dd>
+            <dt>なぜ</dt><dd>AI の回答は日によって変わります。1回の観測で「効いた」と言わず、同じ物差しで比べるためです。</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" id="cases">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Case Study</p>
+        <h2 class="h2">実測して、直して、<br>数字で確かめています。</h2>
+        <p>どの事例も、最初に条件を揃えて測り、同じ物差しで測り直しています。</p>
+      </div>
+      <div class="engines reveal">
+        <table>
+          <thead><tr><th>事例</th><th>何が変わったか</th></tr></thead>
+          <tbody>
+            <tr><th>大衆居酒屋</th><td>店名で聞いたとき、AI が公式サイトを引用した回数 <strong>21 → 41</strong>（64回中、約2倍）<br><small>4つの生成AI・同じ30問・同じ条件。2026年9月29日 → 11月11日</small></td></tr>
+            <tr><th>大衆居酒屋</th><td>表示速度の点数（Lighthouse）スマホ <strong>55 → 86〜89</strong>、PC <strong>56 → 99</strong>、検索向けの点数 <strong>100</strong></td></tr>
+            <tr><th>FP相談Q&amp;Aサイト</th><td>施策から1か月で、Google の AI による概要が<strong>公式の回答ページを引用</strong>。ChatGPT の一般的な質問でも初めて推薦<br><small>Google に登録されたページ 207 → 225（+9%）、重複で評価されないページ 240 → 204（−15%）。Search Console 2026年9月 → 10月</small></td></tr>
+            <tr><th>輸入車専門店</th><td>サーバーの応答 <strong>0.9〜2.1秒 → 0.03〜0.14秒</strong>、スマホでの操作の重さ <strong>470ms → 60ms</strong>。あわせて題名・説明文、英語ページ、コラムの URL を整理</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="cases reveal">
+        <li><b>大衆居酒屋で行ったこと</b><span>食べログ・ホットペッパー・Googleビジネスプロフィールで食い違っていた情報を統一し、公式サイトを作り直して FAQ・構造化データ・llms.txt を整備。</span></li>
+        <li><b>投資用不動産会社</b><span>グループの4サイトを150件で実測し、技術面とあわせて診断。</span></li>
+        <li><b>下着ECブランド（Shopify）</b><span>商品データ、FAQ12問、ブランド紹介と配送ポリシーの原稿を、そのまま反映できる形で納品。</span></li>
+        <li><b>サッカーニュースメディア</b><span>AI の回答での引用状況と、技術面の課題を診断。</span></li>
+      </ul>
+      <p class="reveal" style="margin-top:20px"><a class="link-arrow" href="../products.html#works">実績をすべて見る <span class="arrow">→</span></a></p>
+    </div>
+  </section>
+
+  <section class="section" id="flow">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">How it goes</p>
+        <h2 class="h2">進み方</h2>
+      </div>
+      <ol class="flow reveal">
+        <li><b>お話を聞く</b><span>業種、お客様、競合、気になっていること（無料）</span></li>
+        <li><b>質問を設計する</b><span>お客様が実際にしそうな30問を、一緒に決める</span></li>
+        <li><b>実測と診断</b><span>5つの生成AIで150件を計測し、サイトを技術診断</span></li>
+        <li><b>報告とロードマップ</b><span>結果と原因、直す順番を、打ち合わせでご説明</span></li>
+        <li><b>実装</b><span>構造化データ、FAQ、情報の統一などを反映</span></li>
+        <li><b>再計測</b><span>同じ30問・同じ条件で測り直し、前後を比べる</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section tint" id="plans">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Plans</p>
+        <h2 class="h2">3つの頼み方</h2>
+        <p>サイトの大きさと、どこまで任せたいかで選べます。料金は、お話を伺ってからお見積りします。</p>
+      </div>
+      <div class="plans" id="price">
+        <div class="plan reveal">
+          <p class="en">Diagnosis</p>
+          <h3>診断</h3>
+          <ul>
+            <li>5つの生成AI × 30問の実測（150件）</li>
+            <li>サイトの技術診断</li>
+            <li>報告書と改善のロードマップ</li>
+            <li>結果のご説明（打ち合わせ）</li>
+          </ul>
+          <p class="for">まず現状を知りたい／実装は自社や制作会社で行う</p>
+        </div>
+        <div class="plan reveal" style="--d:.1s">
+          <p class="en">Diagnosis + Build</p>
+          <h3>診断と実装</h3>
+          <ul>
+            <li>診断の内容すべて</li>
+            <li>構造化データ、FAQ、llms.txt、サイトマップの実装</li>
+            <li>各媒体の情報の統一</li>
+            <li>施策後の再計測と前後比較</li>
+          </ul>
+          <p class="for">直すところまで任せたい</p>
+        </div>
+        <div class="plan reveal" style="--d:.2s">
+          <p class="en">Monthly</p>
+          <h3>継続</h3>
+          <ul>
+            <li>定期的な再計測</li>
+            <li>AI に引用されやすいページ・記事の追加</li>
+            <li>Search Console の数字の振り返り</li>
+          </ul>
+          <p class="for">AI の回答の変化を追い続けたい</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="h2">よくある質問</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>AIO・LLMO とは何ですか？</summary><p>ChatGPT や Google の AI による概要（AI Overviews）など、生成AIの回答の中で、自社が正しく紹介され、公式サイトが根拠として引用されるようにする取り組みです。AIO は AI Optimization、LLMO は Large Language Model Optimization の略で、GEO（Generative Engine Optimization）とも呼ばれます。</p></details>
+        <details><summary>SEO とは何が違いますか？</summary><p>SEO は検索結果の順位を上げる取り組み、AIO は AI の回答に名前と公式情報が載るようにする取り組みです。土台（読みやすいページ、正しい構造化データ、重複の整理）は共通で、SEO の土台がそのまま AIO にも効きます。違うのは、AI が回答の根拠に使いやすい形で、事実をはっきり書くことに重みがある点です。</p></details>
+        <details><summary>どの生成AIを調べますか？</summary><p>ChatGPT、Google（AI による概要）、Gemini、Perplexity、Claude の5つです。履歴や個人設定が回答に混ざらないよう、一時チャットや未ログインなど条件を揃えて計測し、条件は報告書に記録します。</p></details>
+        <details><summary>診断だけ頼むこともできますか？</summary><p>できます。診断と改善のロードマップまでをお渡しし、実装は御社や制作会社で進めていただく形にも対応します。実装まで ZUDIA にお任せいただくこともできます。</p></details>
+        <details><summary>効果はどのくらいで出ますか？</summary><p>サイトの状態によって変わります。FP相談Q&amp;Aサイトの事例では、施策から1か月で Google の AI による概要が公式ページを引用するようになり、Google に登録されたページが9%増えました。生成AIの回答は日によって変わるため、同じ質問・同じ条件で再計測して比べます。</p></details>
+        <details><summary>WordPress や Shopify のサイトでも対応できますか？</summary><p>対応できます。これまで Shopify、独自に作られたCMS、静的サイトで実装してきました。サイトを触れない場合は、そのまま反映できる原稿と設定の仕様をお渡しします。</p></details>
+        <details><summary>AI に必ず推薦されるようになりますか？</summary><p>お約束はできません。生成AIの回答は各社のAIが決めるもので、外から操作することはできないからです。ZUDIA が行うのは、AI が御社を正しく理解し、公式サイトを根拠に選びやすくする土台づくりと、その結果を実測で確かめることです。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section on-navy contact" id="contact">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Contact</p>
+        <div class="section-head">
+          <h2 class="h2">まずは、御社が AI に<br>どう見えているかから。</h2>
+          <p>「うちは出てくるのかな」という段階で構いません。業種と気になっていることを教えてください。</p>
+        </div>
+      </div>
+      <div class="contact-actions reveal" style="--d:.15s">
+        <a class="btn btn-primary" href="mailto:info@zudia.jp?subject=AI%E6%A4%9C%E7%B4%A2%E5%AF%BE%E7%AD%96%E3%81%AE%E7%9B%B8%E8%AB%87">メールで相談する <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="../">ZUDIA について</a>
+        <p class="note">info@zudia.jp</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer on-navy section">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="brand" href="../" aria-label="ZUDIA トップへ">
+        <img src="../assets/zudia-symbol.png" alt="" width="38" height="29">
+        <span>
+          <span class="brand-name">ZUDIA</span><br>
+          <span class="brand-tag">TOWARD YOU</span>
+        </span>
+      </a>
+      <p class="footer-message">Toward You</p>
+    </div>
+    <nav class="footer-nav" aria-label="フッター">
+      <a href="../">ZUDIA トップ</a>
+      <a href="../products.html">プロダクト・実績</a>
+      <a href="#what">AIOとは</a>
+      <a href="#plans">プラン</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#contact">お問い合わせ</a>
+      <a href="../privacy.html">プライバシーポリシー</a>
+    </nav>
+    <div class="footer-bottom">
+      <span class="en">© <span data-year>2026</span> ZUDIA Inc.</span>
+      <span>もっと、あなたへ。</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
